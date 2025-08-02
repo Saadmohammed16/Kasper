@@ -1157,6 +1157,13 @@ header nav .form i {
 
 .footer .social-icons i {
     padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.footer .social-icons i:hover {
+    background-color: var(--main-color);
+    transition-duration: 1s;
 }
 
 .footer .copyright {
@@ -1167,5 +1174,6 @@ header nav .form i {
     font-weight: bold;
     color: var(--main-color);
 }
+
 
 /* End Footer */
